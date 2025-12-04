@@ -1,0 +1,26 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/NotesApp.uss?fileID=7433441132597879392&amp;guid=a551d11574efa32ab89968336025b651&amp;type=3#NotesApp" />
+    <ui:VisualElement name="root" style="flex-grow: 1;">
+        <ui:VisualElement name="Header" class="Header" style="flex-grow: 1; background-color: rgb(197, 165, 165); justify-content: center;">
+            <ui:Label text="App de Notes&#10;" style="align-self: center; align-items: center;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="mainContainer" style="flex-grow: 1; flex-direction: row; background-color: rgb(241, 230, 230);">
+            <ui:VisualElement name="leftPanel" style="flex-grow: 1;">
+                <ui:VisualElement name="formContainer" style="flex-grow: 1;">
+                    <ui:Label text="Títol" name="nameLabel" />
+                    <ui:TextField placeholder-text="Ex: Llista de compra" name="nameField" />
+                    <ui:Label text="Nota" name="noteLabel" />
+                    <ui:TextField placeholder-text="Escriu aqui" name="noteField" style="height: 100px; align-self: auto; align-content: flex-start; align-items: stretch; justify-content: flex-start; flex-direction: column; background-position-y: center 0;" />
+                    <ui:Button text="Afegir Nota" selectable="true" name="addButton" />
+                    <ui:Button text="Netejar formulari" name="clearButton" />
+                    <ui:Button text="Canviar tema" name="themeButton" />
+                    <ui:ScrollView name="notesListContainer" style="height: 212px;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="rightPanel" style="flex-grow: 1;">
+                <ui:Label text="[Títol]" name="detailTitleLabel" />
+                <ui:Label text="[Contingut de la nota]" name="detailTextLabel" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
